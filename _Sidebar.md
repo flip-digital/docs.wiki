@@ -1,6 +1,6 @@
 - Home 
 - GMD Project Information
- - [options.glaciermediadigital.ca](http://options.glaciermediadigital.ca/)
+ - options.gmd
  - page2
 
 - Developers
