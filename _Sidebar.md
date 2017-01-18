@@ -5,7 +5,7 @@
     - how to add sites
  - page2
 
-- **Managers**
+- **[Managers](https://github.com/flip-digital/docs/wiki/Managers)**
 - **Designers**
 - **Developers**
  - test
