@@ -19,4 +19,4 @@
 **Technical Documentation**
 
 **Support**
- - FAQ
+ - [**FAQ**](https://github.com/flip-digital/docs/wiki/FAQ)
