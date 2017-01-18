@@ -7,15 +7,14 @@
 
 ### **GMD Sites References:**
 
-- [glaciermediadigital.ca](http://glaciermediadigital.ca/)
-> official public site 
+- [Official Website](http://glaciermediadigital.ca/)
 
-- [options.glaciermediadigital.ca](http://options.glaciermediadigital.ca/)
+- [Portfolio Website](http://options.glaciermediadigital.ca/)
 > Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
 
-- [resources.glaciermediadigital.ca](http://resources.glaciermediadigital.ca/)
+- [Resources Website](http://resources.glaciermediadigital.ca/)
 > here you can find useful articles for:  
 INTERNAL RESOURCES / CLIENT RESOURCES / DIGITAL TRAINING
 
-- [order.glaciermediadigital.ca](http://order.glaciermediadigital.ca/)
-> Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+- [Order Wbsite](http://order.glaciermediadigital.ca/)
+> Useful informations and setting up project with the clients. 
