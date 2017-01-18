@@ -6,6 +6,7 @@
  - page2
 
 - **[Managers](https://github.com/flip-digital/docs/wiki/Managers)**
+ - [Article #1](https://github.com/flip-digital/docs/wiki/Article-%231/_edit)
 - **Designers**
 - **Developers**
  - test
