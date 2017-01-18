@@ -11,7 +11,7 @@
 > Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
 
 - [resources.glaciermediadigital.ca](http://resources.glaciermediadigital.ca/)
-> here you can find useful articles for:  INTERNAL RESOURCES
+> here you can find useful articles for:  INTERNAL RESOURCES / CLIENT RESOURCES / DIGITAL TRAINING
 
 - [order.glaciermediadigital.ca](http://order.glaciermediadigital.ca/)
 > Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
