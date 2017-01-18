@@ -5,20 +5,20 @@
 - [**Article #1**](https://github.com/flip-digital/docs/wiki/Article-%231)
 - [**Article #2**](https://github.com/flip-digital/docs/wiki/Article-%232/)
 
-**Designers**
+###**Designers**
  - [**Resources**](https://github.com/flip-digital/docs/wiki/Resources-design)
 
-**Developers**
+###**Developers**
  - [**Commit Convention**](https://github.com/flip-digital/docs/wiki/Commit-Convention)
  - [**Resources**](https://github.com/flip-digital/docs/wiki/Resources)
 
-**Socials**
+###**Socials**
 - [**Article #1**](https://github.com/flip-digital/docs/wiki/Article-%231)
 - [**Article #2**](https://github.com/flip-digital/docs/wiki/Article-%232/)
 
-**Tutorials**
+###**Tutorials**
 
-**Technical Documentation**
+###**Technical Documentation**
 
-**Support**
+###**Support**
  - [**FAQ**](https://github.com/flip-digital/docs/wiki/FAQ)
