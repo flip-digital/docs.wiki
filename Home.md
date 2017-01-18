@@ -4,9 +4,9 @@
 
 #### **GMD Sites References**
 
-- [glaciermediadigital.ca](http://glaciermediadigital.ca/)  -> 
+- [glaciermediadigital.ca](http://glaciermediadigital.ca/)
 > official public site 
 
 
-- [resources.glaciermediadigital.ca](http://resources.glaciermediadigital.ca/) -  
+- [resources.glaciermediadigital.ca](http://resources.glaciermediadigital.ca/)
 > here you can find useful articles for:  INTERNAL RESOURCES
