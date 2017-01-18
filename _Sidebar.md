@@ -5,6 +5,7 @@
     - how to add sites
  - page2
 
+- **Managers**
 - **Developers**
  - test
  2 test2
