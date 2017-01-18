@@ -1,3 +1,9 @@
+**Table of Contents**
+
+[Examples](#examples)
+
+[Commit Message Format](#commit-message-format)
+
 ### Examples
 
 Appears under "Features" header, pencil subheader:
