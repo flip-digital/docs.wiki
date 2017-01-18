@@ -1,4 +1,4 @@
-- [Home](https://github.com/flip-digital/GMD-wiki/wiki) 
+- [**Home**](https://github.com/flip-digital/GMD-wiki/wiki) 
 - GMD Project Information
  - options.gmd
    - project info
