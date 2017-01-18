@@ -1,8 +1,8 @@
 ### Index of Questions
 
 [Lorem ipsum dolor sit amet, consectetur adipiscing elit?](#lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit?)<br>
-[Commit Message Format](#commit-message-format)<br>
-[Revert](#revert)<br>
+[Donec scelerisque eleifend dui blandit dignissim?](#donec-scelerisque-eleifend-dui-blandit-dignissim?)<br>
+[Quisque non ornare diam?](#quisque-non-ornare-diam?)<br>
 
 #### Q: Lorem ipsum dolor sit amet, consectetur adipiscing elit?
 
