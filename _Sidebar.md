@@ -6,11 +6,13 @@
  - page2
 
 - **Managers**
+- **Designers**
 - **Developers**
  - test
  2 test2
 
-- **Designers**
+- **Socials**
+- **Tutorials**
 - **Technical Documentation**
 - **Support**
  - FAQ
