@@ -1,8 +1,14 @@
 **Table of Contents**
 
-[Examples](#examples)
+[Examples](#examples)<br>
+[Commit Message Format](#commit-message-format)<br>
+[Revert](#revert)<br>
+[Type](#type)<br>
+[Scope](#scope)<br>
+[Subject](#subject)<br>
+[Body](#body)<br>
+[Footer](#footer)<br>
 
-[Commit Message Format](#commit-message-format)
 
 ### Examples
 
