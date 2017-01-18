@@ -11,3 +11,5 @@
 
 - Designers
 - Technical Documentation
+- Support
+ - FAQ
