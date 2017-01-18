@@ -5,3 +5,7 @@ Useful resources for Designers to make work super awesome! 🎨 😸
  
 ### Collaborate
 - [Zeplin](https://zeplin.io/) - Design hand-off has never been easier. Generate styleguides and resources, automatically.
+
+
+### Tutorials / Tips 
+[Sketch Together](https://www.youtube.com/channel/UCZHkx_OyRXHb1D3XTqOidRw) - jsgdfkjahdsljfhalkdfha
