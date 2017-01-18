@@ -6,6 +6,7 @@
 - [**Article #2**](https://github.com/flip-digital/docs/wiki/Article-%232/)
 
 **Designers**
+ - [Resources](https://github.com/flip-digital/docs/wiki/Resources-design)
 
 **Developers**
  - [**Commit Convention**](https://github.com/flip-digital/docs/wiki/Commit-Convention)
