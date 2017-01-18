@@ -8,11 +8,13 @@
 **Designers**
 
 **Developers**
- - test
- 2 test2
+ - 
 
-- **Socials**
-- **Tutorials**
-- **Technical Documentation**
-- **Support**
+**Socials**
+
+**Tutorials**
+
+**Technical Documentation**
+
+**Support**
  - FAQ
