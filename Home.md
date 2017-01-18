@@ -2,7 +2,7 @@
 **Please use the sidebar on the right to navigate through this WIKI.**
 
 
-#### **GMD Sites References**
+#### **GMD Sites References:**
 
 - [glaciermediadigital.ca](http://glaciermediadigital.ca/)
 > official public site 
