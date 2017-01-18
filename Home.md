@@ -1,5 +1,7 @@
 # **Welcome to the GMD wiki!**
 
+![gmd-logo](https://github.com/flip-digital/docs/blob/master/images/glacier-digital-logo.png)
+
 **Please use the sidebar on the right to navigate through this WIKI.**
 
 
