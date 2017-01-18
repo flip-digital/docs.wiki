@@ -9,6 +9,7 @@
 
 **Developers**
  - [**Commit Convention**](https://github.com/flip-digital/docs/wiki/Commit-Convention)
+ - [**Resources**](https://github.com/flip-digital/docs/wiki/Resources)
 
 **Socials**
 
