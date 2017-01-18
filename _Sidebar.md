@@ -1,6 +1,8 @@
 - Home 
 - GMD Project Information
  - options.gmd
+   - project info
+   - how to add sites
  - page2
 
 - Developers
