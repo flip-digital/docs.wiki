@@ -3,7 +3,7 @@ Welcome to GMD Brand Guideline
 ### Index of Contents
 
 * [Logo](#logo)<br>
-* [Fonts](#quisque-non-ornare-diam?)<br>
+* [Fonts](#fonts)<br>
 * [Colors](#quisque-non-ornare-diam?)<br>
 
 ***
@@ -11,15 +11,18 @@ Welcome to GMD Brand Guideline
 
 ## Logo 
 
-##### Favicon
+####Favicon<br>
 ![GMD-favicon](https://github.com/flip-digital/docs/blob/master/images/gmd-favicon.png?raw=true)
 
-##### Primary Logo
-![gmd-logo](https://github.com/flip-digital/docs/blob/master/images/glacier-digital-logo.png)<br>
-[download](https://github.com/flip-digital/docs/raw/master/designers-files/ai/GlacierDigital-logo-reverse.ai) color GMD logo & favicon
+#### Primary Logo<br>
+![gmd-logo](https://github.com/flip-digital/docs/blob/master/images/glacier-digital-logo.png)<br><br>
+[download AI](https://github.com/flip-digital/docs/raw/master/designers-files/ai/glacier_digital_logo_redesign_final-colour.ai) color GMD logo & favicon
 
-##### Reversed Logo
-![GMD-logo-reverse](https://github.com/flip-digital/docs/blob/master/images/gmd-logo-reverse.png?raw=true)
+#### Reversed Logo<br>
+![GMD-logo-reverse](https://github.com/flip-digital/docs/blob/master/images/gmd-logo-reverse.png?raw=true)<br><br>
+[download](https://github.com/flip-digital/docs/raw/master/designers-files/ai/GlacierDigital-logo-reverse.ai) AI reversed GMD logo
 
 
 ***
+
+## Fonts
