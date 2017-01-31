@@ -20,3 +20,6 @@ Welcome to GMD Brand Guideline
 
 ##### Reversed Logo
 ![GMD-logo-reverse](https://github.com/flip-digital/docs/blob/master/images/gmd-logo-reverse.png?raw=true)
+
+
+***
