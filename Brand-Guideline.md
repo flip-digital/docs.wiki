@@ -2,7 +2,7 @@ Welcome to GMD Brand Guideline
 
 ### Index of Contents
 
-* [Logo](#quisque-non-ornare-diam?)<br>
+* [Logo](#logo)<br>
 * [Fonts](#quisque-non-ornare-diam?)<br>
 * [Colors](#quisque-non-ornare-diam?)<br>
 
@@ -15,7 +15,7 @@ Welcome to GMD Brand Guideline
 ![GMD-favicon](https://github.com/flip-digital/docs/blob/master/images/gmd-favicon.png?raw=true)
 
 ##### Primary Logo
-![gmd-logo](https://github.com/flip-digital/docs/blob/master/images/glacier-digital-logo.png)
+![gmd-logo](https://github.com/flip-digital/docs/blob/master/images/glacier-digital-logo.png)<br>
 [download](https://github.com/flip-digital/docs/raw/master/designers-files/ai/GlacierDigital-logo-reverse.ai) color GMD logo & favicon
 
 ##### Reversed Logo
