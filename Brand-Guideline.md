@@ -4,7 +4,7 @@ Welcome to GMD Brand Guideline
 
 * [Logo](#logo)<br>
 * [Fonts](#fonts)<br>
-* [Colors](#quisque-non-ornare-diam?)<br>
+* [Colors](#colors)<br>
 
 ***
 
@@ -31,4 +31,4 @@ Welcome to GMD Brand Guideline
 
 ***
 
-
+### Colors
