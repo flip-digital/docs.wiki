@@ -26,3 +26,10 @@ Welcome to GMD Brand Guideline
 ***
 
 ## Fonts
+
+* [Source Sans Pro](https://fonts.google.com/specimen/Source+Sans+Pro) (`regular` and `light` types of font)
+
+
+***
+
+
