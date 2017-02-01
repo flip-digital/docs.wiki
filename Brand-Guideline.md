@@ -9,7 +9,7 @@ Welcome to GMD Brand Guideline
 ***
 
 
-## Logo 
+### Logo 
 
 ####Favicon<br>
 ![GMD-favicon](https://github.com/flip-digital/docs/blob/master/images/gmd-favicon.png?raw=true)
@@ -25,10 +25,9 @@ Welcome to GMD Brand Guideline
 
 ***
 
-## Fonts
+### Fonts
 
-* [Source Sans Pro](https://fonts.google.com/specimen/Source+Sans+Pro) (`regular` and `light` types of font)
-
+* [Source Sans Pro](https://fonts.google.com/specimen/Source+Sans+Pro) (`regular`,`light`,`semi-bold` types of font)
 
 ***
 
